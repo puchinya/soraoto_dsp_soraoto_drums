@@ -4,7 +4,7 @@
 ![Rust](https://img.shields.io/badge/Rust-no__std-orange?logo=rust)
 ![WebAssembly](https://img.shields.io/badge/WebAssembly-simd128-654FF0?logo=webassembly&logoColor=white)
 
-[soraotoDSL](https://github.com/puchinya/soraoto_dsl) 向けのドラム音源プラグインです。キック、スネア、ハイハット、タム、シンバル、パーカッションを1つにまとめています。
+[Soraoto DSL](https://github.com/puchinya/soraoto_dsl) 向けのドラム音源プラグインです。キック、スネア、ハイハット、タム、シンバル、パーカッションを1つにまとめています。
 
 録音サンプルは使わず、すべての音を計算で合成します。
 
@@ -34,7 +34,7 @@
 
 ## インストール
 
-soraotoDSLに同梱されているので、入れる必要はありません。soraotoDSLは、[Releases](https://github.com/puchinya/soraoto_dsp_soraoto_drums/releases)のファイルを使います。
+Soraoto DSLに同梱されているので、入れる必要はありません。Soraoto DSLは、[Releases](https://github.com/puchinya/soraoto_dsp_soraoto_drums/releases)のファイルを使います。
 
 自分で作るときは、[ビルド](#ビルド)を見てください。
 
@@ -69,7 +69,7 @@ python3 tools/build_plugin.py
 | --- | --- |
 | `soraoto-drums.soraotoplug` | プラグイン |
 | `soraoto-drums.soraotoplug.sha256` | チェックサム |
-| `soraoto-drums.presets.json` | プリセットの値。soraotoDSLが音源の一覧を作るときに使う |
+| `soraoto-drums.presets.json` | プリセットの値。Soraoto DSLが音源の一覧を作るときに使う |
 | `THIRD_PARTY_LICENSES.txt` | 使っているもののライセンス |
 | `plugin.wasm` | 試験用のモジュール |
 

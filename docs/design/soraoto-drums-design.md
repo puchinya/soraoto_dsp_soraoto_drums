@@ -75,7 +75,7 @@ cwebp -q 86 build/kit.ppm -o metadata/archive/ui/kit.webp
 
 `soraoto-dsp`、`soraoto-plugin-sdk`、`soraoto-plugin-build`は、soraoto_dslのcommitを`Cargo.toml`で固定して使う。版は、workspaceの`version`だけで管理する。
 
-`tools/build_plugin.py`は、`plugin.wasm`を入れた`dist/soraoto-drums.soraotoplug`を作る。画面と案内は、`plugin.wasm`の中のアーカイブにある。プラグインの中の記述子はプリセットの名前だけを持つため、値は同じ場所の`soraoto-drums.presets.json`で渡す。リリースには両方を付け、soraotoDSLは同じ版の組を、SHA-256を固定して使う。
+`tools/build_plugin.py`は、`plugin.wasm`を入れた`dist/soraoto-drums.soraotoplug`を作る。画面と案内は、`plugin.wasm`の中のアーカイブにある。プラグインの中の記述子はプリセットの名前だけを持つため、値は同じ場所の`soraoto-drums.presets.json`で渡す。リリースには両方を付け、Soraoto DSLは同じ版の組を、SHA-256を固定して使う。
 
 生成物は`dist/`、`build/`とcargoの出力に置き、バイナリをコミットしない。
 

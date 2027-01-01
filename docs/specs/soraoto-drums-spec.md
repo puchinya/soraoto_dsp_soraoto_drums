@@ -7,7 +7,7 @@
 
 ## 1. 範囲と権限
 
-録音を使わずに合成する、ステレオのドラム音源の動作を定める。Pluginの識別、ライフサイクル、ABIの一般的な動作は、共通のsoraotoDSLのPlugin仕様([`03-plugin-model.md`](https://github.com/puchinya/soraoto_dsl/blob/main/docs/specs/soraotoDSL/spec/03-plugin-model.md)、[`04-realtime-abi.md`](https://github.com/puchinya/soraoto_dsl/blob/main/docs/specs/soraotoDSL/spec/04-realtime-abi.md))が定める。
+録音を使わずに合成する、ステレオのドラム音源の動作を定める。Pluginの識別、ライフサイクル、ABIの一般的な動作は、共通のSoraoto DSLのPlugin仕様([`03-plugin-model.md`](https://github.com/puchinya/soraoto_dsl/blob/main/docs/specs/soraotoDSL/spec/03-plugin-model.md)、[`04-realtime-abi.md`](https://github.com/puchinya/soraoto_dsl/blob/main/docs/specs/soraotoDSL/spec/04-realtime-abi.md))が定める。
 
 共通のPlugin仕様と食い違うときは、共通の仕様が優先する。該当する変更を止めて要件か設計の段階へ戻り、公開のABIに関わる食い違いを実装で解決しない。
 
@@ -25,7 +25,7 @@
 | [`descriptor.json`](../../metadata/descriptor.json) | パラメータの宣言、`kit`の列挙値、出力、Pluginのメタデータ |
 | [`presets.json`](../../metadata/presets.json) | factory presetの値、識別、[音楽的な属性](https://github.com/puchinya/soraoto_dsl/blob/main/docs/specs/soraotoDSL/spec/05-plugin-services.md#309-programの一覧) |
 
-配布の形は`soraoto-drums.soraotoplug`とする。soraotoDSLは、このリポジトリのソースではなく、公開した配布物を使う。実行時のdescriptorは、この2つと一致する。この仕様に、すべてのパラメータの宣言やプリセットの値を写さない。
+配布の形は`soraoto-drums.soraotoplug`とする。Soraoto DSLは、このリポジトリのソースではなく、公開した配布物を使う。実行時のdescriptorは、この2つと一致する。この仕様に、すべてのパラメータの宣言やプリセットの値を写さない。
 
 ## 4. 鍵の割り当て
 
