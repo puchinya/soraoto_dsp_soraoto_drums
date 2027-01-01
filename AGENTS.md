@@ -6,10 +6,10 @@ Use `rtk` before shell commands. Use `rtk gh` for GitHub operations and `rtk git
 
 ## Scope and authority
 
-`soraoto_dsp_soraoto_drums` builds Soraoto Drums, the bundled drum plugin (`.soraotoplug`) of [soraotoDSL](https://github.com/puchinya/soraoto_dsl). `soraoto_dsl` uses only the released file, never the sources here.
+`soraoto_dsp_soraoto_drums` builds Soraoto Drums, the bundled drum plugin (`.soraotoplug`) of [Soraoto DSL](https://github.com/puchinya/soraoto_dsl). `soraoto_dsl` uses only the released file, never the sources here.
 
 - Start documentation lookup at [`docs/README.md`](docs/README.md).
-- [`docs/specs/`](docs/specs/) owns the product contract (WHAT), [`docs/design/`](docs/design/) the implementation decisions (HOW). Neither can redefine the soraotoDSL language or the Plugin ABI, which `soraoto_dsl` owns (`docs/specs/soraotoDSL/`).
+- [`docs/specs/`](docs/specs/) owns the product contract (WHAT), [`docs/design/`](docs/design/) the implementation decisions (HOW). Neither can redefine the Soraoto DSL language or the Plugin ABI, which `soraoto_dsl` owns (`docs/specs/soraotoDSL/`).
 - [`metadata/descriptor.json`](metadata/descriptor.json) owns parameters, enum values and outputs; [`metadata/presets.json`](metadata/presets.json) owns presets. Do not copy their contents into documents.
 - The history before version 0.1.0 is in `soraoto_dsl`, under `wasm/plugins/dsp/drum-machine/`.
 

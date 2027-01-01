@@ -10,7 +10,7 @@ const entry = catalogEntry(descriptorOf(module), "soraoto-drums"), { screen, dia
 const check = (name: string, wrong: string[]) => { if (wrong.length) process.exitCode = 1; console.log(`${wrong.length ? "FAIL" : "PASS"} ${name}${wrong.length ? `: ${wrong.join(", ")}` : ""}`); };
 check(`screen, read by ${dsl}`, diagnostics.map((d: any) => `${d.line}: ${d.message}`));
 
-// soraotoDSL takes no longer ones, because its answers for an agent have no room for them.
+// Soraoto DSL takes no longer ones, because its answers for an agent have no room for them.
 const MOST = 220, texts = (p: any): [string, string][] => [[p.path, p.description ?? ""], ...(p.values ?? []).map((v: string, i: number) => [`${p.path}: ${v}`, p.values_about?.[i] ?? ""])];
 check("descriptions", [["the plugin", entry.about.description], ...Object.entries<string>(entry.presets_about), ...entry.parameters.filter((p: any) => !p.hidden).flatMap(texts)].filter(([, t]) => !t.trim() || t.length > MOST).map(([n]) => n));
 

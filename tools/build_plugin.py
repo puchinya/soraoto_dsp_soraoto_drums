@@ -10,7 +10,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DIST = ROOT / "dist"
 NAME = "soraoto-drums"
-# A module for shared memory that the engine can put anywhere: the form that soraotoDSL loads.
+# A module for shared memory that the engine can put anywhere: the form that Soraoto DSL loads.
 FLAGS = ["-Ctarget-feature=+simd128,+atomics,+bulk-memory", "-Crelocation-model=pic"] + [
     f"-Clink-arg={a}" for a in ("--shared-memory", "--import-memory", "--max-memory=4294967296", "-shared", "--experimental-pic")]
 

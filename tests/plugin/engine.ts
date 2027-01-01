@@ -1,11 +1,11 @@
-// Plays the built plugin in the engine of soraotoDSL. SORAOTO_DSL_DIR is a checkout of it in which `node engine/build.ts` was run;
+// Plays the built plugin in the engine of Soraoto DSL. SORAOTO_DSL_DIR is a checkout of it in which `node engine/build.ts` was run;
 // without it the folder next to this repository.
 import { existsSync, readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 
 export const root = resolve(import.meta.dirname, "../.."), dsl = resolve(process.env.SORAOTO_DSL_DIR ?? resolve(root, "../soraoto_dsl"));
-/** A source of soraotoDSL. */
+/** A source of Soraoto DSL. */
 export const from = (path: string): Promise<any> => import(pathToFileURL(resolve(dsl, path)).href);
 
 const module = (file: string) => {
