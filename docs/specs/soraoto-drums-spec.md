@@ -13,7 +13,7 @@
 
 ## 2. 識別
 
-- Plugin IDは`soraoto.dsp.soraoto-drums`、提供元は`soraoto`、表示名は`Soraoto Drums`とする。IDと表示名に版番号を含めない。
+- Plugin IDは`soraoto.dsp.soraoto-drums`、提供元は`Soraoto`、表示名は`Soraoto Drums`とする。IDと表示名に版番号を含めない。
 - `compatible_plugin_ids`は空とする。
 - 曲の中での名前は`SoraotoDrums`とする。
 - 曲の設定は、共通のDSLの`PluginConfigurationV1`で保存する。独自の保存形式と、Pluginが持つ永続的な状態はない。
